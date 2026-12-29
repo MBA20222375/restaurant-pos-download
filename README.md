@@ -1,43 +1,49 @@
-# تحميل برنامج إدارة المطعم — RestaurantPOS
+# RestaurantPOS | برنامج إدارة المطعم
 
-برنامج ويندوز كامل لإدارة المطعم، بيشتغل **أوفلاين** على الكمبيوتر من غير إنترنت.
+RestaurantPOS برنامج نقاط بيع وإدارة مطعم يعمل محليًا على أجهزة Windows. صُمم للمطاعم التي يديرها فريق من المدير والويتر والشيف والكاشير. يعمل الجهاز الرئيسي دون إنترنت، ويمكن توصيل أجهزة أخرى به عبر شبكة Wi-Fi المحلية.
 
-## التحميل
+RestaurantPOS is an offline Windows point-of-sale and restaurant operations system for restaurants with a manager, waiters, kitchen staff and cashiers. Run it on one main PC and connect other staff devices over the same local Wi-Fi network.
 
-افتح صفحة **Releases** على اليمين، ونزّل الملف `RestaurantPOS-Setup.exe` من آخر إصدار. مش محتاج حساب.
+## نطاق الفروع | Branch scope
 
-- حجم الملف: 145,984,110 بايت (حوالي 139 ميجا)
-- SHA-256: `02793d2dbafd7f5b6292064d10bfd6aa919e1975ac4c0a0ed0e725081dba351b`
+كل تثبيت مخصص لفرع واحد. إدارة عدة فروع على قاعدة بيانات واحدة غير مشمولة.
 
-## التسطيب
+One branch per installation. Managing multiple branches from a shared database is not included.
 
-1. شغّل `RestaurantPOS-Setup.exe`.
-2. لو ظهرت رسالة من ويندوز (SmartScreen) اضغط "More info" ثم "Run anyway" — الملف مش موقّع رقميًا.
-3. بعد التسطيب افتح البرنامج من الاختصار على الديسكتوب.
+## التحميل | Download
 
-## حسابات الدخول التجريبية
+حمّل `RestaurantPOS-Setup.exe` من [صفحة أحدث إصدار](https://github.com/MBA20222375/restaurant-pos-download/releases/latest). لا تحتاج إلى حساب GitHub.
 
-| الدور | اسم المستخدم | الرقم السري |
-|---|---|---|
-| مدير | `admin` | `1234` |
-| ويتر | `waiter1` | `1111` |
-| شيف | `chef1` | `1111` |
-| كاشير | `cashier1` | `1111` |
+Download `RestaurantPOS-Setup.exe` from the [latest release page](https://github.com/MBA20222375/restaurant-pos-download/releases/latest). No GitHub account is required.
 
-## المميزات
+## الوظائف | What it does
 
-- أدمن / ويتر / شيف / كاشير — كل دور ليه شاشته وصلاحياته.
-- ترابيزات بأرقام، الويتر ياخد الطلب، والطلب يظهر على شاشة المطبخ فورًا برقم الترابيزة.
-- الشيف يعلّم جاهز، والويتر يشوفه ويقدّم ويطلب الحساب.
-- فواتير وطباعة حرارية 80مم وA4 وPDF، وورديات وإغلاق درج.
-- منيو وأقسام وموظفين وصلاحيات وتقارير + تصدير Excel.
-- مخزون وموردين ومشتريات ومرتجعات وتواريخ صلاحية وتنبيهات وهالك.
-- تيك أواي وتوصيل، قاعدة عملاء، تقسيم فاتورة، بقشيش، إغلاق يومي Z، ونسخ احتياطي.
-- نسخة تجريبية 7 أيام، وبعدها مفتاح تفعيل للجهاز.
-- أكواد خصم وعروض Happy Hour ووجبات كومبو، باركود، ضريبة لكل صنف، صلاحيات دقيقة، مظهر نهاري، أرقام عربية.
-- حجوزات، نقل/دمج ترابيزات، مصروفات، سجل نشاط، إشعارات، بحث سريع، طباعة أمر تحضير.
-- وضع سيرفر محلي: جهاز يشغّل السيرفر والباقي يتوصلوا عليه على نفس الواي فاي مع تحديث فوري.
+- **الأدوار والطلبات:** شاشات منفصلة للمدير والويتر والشيف والكاشير. الويتر يسجل طلب الترابيزة، ويظهر الطلب للمطبخ برقم الترابيزة؛ وبعد تجهيز الطلب يتابع الويتر حالته.
+- **البيع والفواتير:** تسجيل الطلبات، دفع نقدي أو بوسيلة أخرى، فواتير وإيصالات، ورديات وتقارير مبيعات.
+- **المنيو والمخزون:** إدارة الأصناف والترابيزات والموظفين، المخزون والموردين والمشتريات والمرتجعات وتواريخ الصلاحية.
+- **إضافات v1.4.0:** أكواد خصم، عروض وHappy Hour، وجبات كومبو، باركود للأصناف، ضريبة لكل صنف، صلاحيات دقيقة، مظهر ليلي ونهاري، وأرقام عربية أو إنجليزية.
+- **أجهزة متعددة في الفرع:** يمكن لجهاز أن يعمل كخادم محلي، وتتصل به أجهزة الفريق على شبكة Wi-Fi نفسها.
 
-## ملاحظة
+- **Roles and orders:** Separate screens for managers, waiters, kitchen staff and cashiers. Waiters place table orders; the kitchen sees the table number and updates order status for the waiter.
+- **Sales and billing:** Order checkout, cash and other payment types, invoices and receipts, shifts and sales reports.
+- **Menu and stock:** Manage menu items, tables and staff, inventory, suppliers, purchases, returns and expiry dates.
+- **v1.4.0 additions:** Discount codes, scheduled offers and Happy Hour, combo meals, item barcodes, tax per item, fine-grained staff permissions, dark and light themes, and Arabic or English numerals.
+- **Devices in one branch:** One PC can act as a local server for other staff devices on the same Wi-Fi network.
 
-الإصدار ده لسه ما اتجربش على جهاز ويندوز حقيقي وقت البناء. جرّبه الأول على جهاز واحد، وابعت أي ملاحظة.
+## التثبيت والتجربة | Install and trial
+
+### خطوات التثبيت والتجربة
+
+1. نزّل `RestaurantPOS-Setup.exe` من صفحة الإصدار وشغّله.
+2. لو ظهر تحذير Windows SmartScreen، تذكّر أن ملف التثبيت غير موقّع رقميًا. ثبّته فقط إذا كنت تثق بمصدره.
+3. النسخة التجريبية تعمل لمدة 7 أيام؛ بعدها يطلب البرنامج مفتاح تفعيل خاص بالجهاز.
+
+### Installation and trial
+
+1. Download and run `RestaurantPOS-Setup.exe` from the release page.
+2. Windows SmartScreen may warn because the installer is unsigned. Install it only if you trust its source.
+3. The trial runs for 7 days; after that, the app requires a device-specific activation key.
+
+**ملاحظة اختبار:** لم يُختبر ملف التثبيت على جهاز Windows فعلي أثناء إعداد الإصدار. جرّبه أولًا على جهاز واحد قبل استخدامه في العمل اليومي.
+
+**Test note:** The installer was not tested on a physical Windows PC during release preparation. Try it on one PC before relying on it for daily operations.
